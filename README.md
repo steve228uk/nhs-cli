@@ -26,6 +26,14 @@ macOS uses Keychain. Desktop Linux needs an unlocked Secret Service provider suc
 
 [The installer](INSTALL.md) supports local coding agents and **Grokbot**. Grokbot saves the same NHS skill using skill-write and runs the CLI on your Mac through local execution. It never installs or logs in on its own hosted computer. Passwords and OTPs stay in your terminal, including when an iMessage skill is installed.
 
+### Test the CLI with a ChatGPT dot
+
+Paste this into your dot's chat. This is a CLI smoke test on the dot's cloud computer, not a plugin or MCP install:
+
+> On your cloud computer, install `@steve228uk/nhs-cli@0.1.0` into a dedicated, user-writable npm prefix with install scripts disabled. Use Node 22 or 24. Follow the isolated smoke test in https://github.com/steve228uk/nhs-cli/blob/codex/dot-cli-smoke-test/docs/chatgpt-dot-install.md. Tell me the installed version, whether `doctor` passed, and whether the fresh test profile has a session. Do not log in, ask for credentials or codes, or access any NHS data.
+
+See the [Dot install and login guide](docs/chatgpt-dot-install.md) for the commands, what the smoke test verifies, and the private login option on your Mac.
+
 ### Install the agent skill yourself
 
 One `nhs` skill covers reads, login recovery, exports, and explicitly authorized repeat-prescription requests. With the [skills CLI](https://github.com/vercel-labs/skills), select your agent:
