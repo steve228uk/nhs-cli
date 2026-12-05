@@ -30,7 +30,7 @@ macOS uses Keychain. Desktop Linux needs an unlocked Secret Service provider suc
 
 Paste this into your dot's chat. This is a CLI smoke test on the dot's cloud computer, not a plugin or MCP install:
 
-> On your cloud computer, install `@steve228uk/nhs-cli@0.1.0` into a dedicated, user-writable npm prefix with install scripts disabled. Use Node 22 or 24. Follow the isolated smoke test in https://github.com/steve228uk/nhs-cli/blob/codex/dot-cli-smoke-test/docs/chatgpt-dot-install.md. Tell me the installed version, whether `doctor` passed, and whether the fresh test profile has a session. Do not log in, ask for credentials or codes, or access any NHS data.
+> On your cloud computer, install `@steve228uk/nhs-cli@0.1.0` into a dedicated, user-writable npm prefix with install scripts disabled. Use Node 22 or 24. Use the isolated smoke test in `docs/chatgpt-dot-install.md` alongside this README. Use a fresh temporary profile and throwaway encrypted-storage key, then delete that temporary profile. Tell me the installed version, whether `doctor` passed, and whether the fresh test profile has a session. Do not log in, ask for credentials or codes, or access any NHS data.
 
 See the [Dot install and login guide](docs/chatgpt-dot-install.md) for the commands, what the smoke test verifies, and the private login option on your Mac.
 
